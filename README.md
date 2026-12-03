@@ -4,15 +4,13 @@ A lightweight browser-based React prototype designed for a residential cleaning 
 
 ## Live Workflow & Demo Accounts
 
-Test the full role-based workflow using the quick-login buttons or by signing in
+Test the full role-based workflow using the quick-login buttons or by signing in.
 
 1. **Employee (`employee` / `demo123`)** – Views their own weekly schedule, reports or cancels an absence (_Sick Leave_ or _Personal Emergency_), and sees when a shift is covered.
 2. **Substitute (`substitute` / `demo123`)** – Views open shifts and can claim a shift directly.
 3. **Manager (`manager` / `demo123`)** – Monitors the weekly employee shift matrix, sees shifts needing a substitute, and assigns available substitutes without double-booking.
 
 Use the **Reset Demo** button in the top navigation bar at any time to restore the initial state.
-
-## Run Locally
 
 ## Run Locally
 
