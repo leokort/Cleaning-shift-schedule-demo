@@ -25,6 +25,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  overflow-x: auto;
 }
 
 .gap {
@@ -32,6 +33,7 @@ body {
   gap: 8px;
   align-items: center;
   justify-content: center;
+  flex-wrap: wrap;
 }
 
 .red {
@@ -146,11 +148,4 @@ a {
     gap: 12px;
   }
 
-  .gap {
-    flex-wrap: wrap;
-  }
-
-  .box {
-    overflow-x: auto;
-  }
 }
