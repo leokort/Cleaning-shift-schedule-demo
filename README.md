@@ -20,7 +20,7 @@ Requires **Node.js** (v18 or newer).
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/leokort/Cleaning-shift-schedule-demo.git
    ```
 2. Navigate to the project folder:
    ```bash
