@@ -4,7 +4,7 @@ A lightweight browser-based React prototype designed for a residential cleaning 
 
 ## Live Workflow & Demo Accounts
 
-Test the full role-based workflow using the quick-login buttons on the login screen (password for all accounts: `demo123`):
+Test the full role-based workflow using the quick-login buttons or by signing in
 
 1. **Employee (`employee` / `demo123`)** – Views their own weekly schedule, reports or cancels an absence (_Sick Leave_ or _Personal Emergency_), and sees when a shift is covered.
 2. **Substitute (`substitute` / `demo123`)** – Views open shifts and can claim a shift directly.
@@ -14,17 +14,29 @@ Use the **Reset Demo** button in the top navigation bar at any time to restore t
 
 ## Run Locally
 
-1. Install dependencies:
+## Run Locally
+
+Requires **Node.js** (v18 or newer).
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com
+   ```
+2. Navigate to the project folder:
+   ```bash
+   cd Cleaning-shift-schedule-demo
+   ```
+3. Install dependencies:
    ```bash
    npm install
    ```
-2. Start the development server:
+4. Start the development server:
    ```bash
    npm run dev
    ```
-3. Open the local URL shown in the terminal (usually `http://localhost:5173`).
+5. Open the local URL shown in the terminal (usually `http://localhost:5173`).
 
-## Scope 
+## Scope
 
 - **Focused Problem Solving:** Intentionally scoped around real-time absence reporting and substitute dispatch.
 
